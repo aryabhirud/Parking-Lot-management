@@ -1,0 +1,226 @@
+[
+  {
+    "spot_id": "1-01",
+    "floor_id": 1,
+    "floor_name": "Floor 1 (Ground)",
+    "size": "S",
+    "occupied": false,
+    "ticket_id": null
+  },
+  {
+    "spot_id": "1-02",
+    "floor_id": 1,
+    "floor_name": "Floor 1 (Ground)",
+    "size": "S",
+    "occupied": false,
+    "ticket_id": null
+  },
+  {
+    "spot_id": "1-03",
+    "floor_id": 1,
+    "floor_name": "Floor 1 (Ground)",
+    "size": "S",
+    "occupied": false,
+    "ticket_id": null
+  },
+  {
+    "spot_id": "1-04",
+    "floor_id": 1,
+    "floor_name": "Floor 1 (Ground)",
+    "size": "M",
+    "occupied": false,
+    "ticket_id": null
+  },
+  {
+    "spot_id": "1-05",
+    "floor_id": 1,
+    "floor_name": "Floor 1 (Ground)",
+    "size": "M",
+    "occupied": false,
+    "ticket_id": null
+  },
+  {
+    "spot_id": "1-06",
+    "floor_id": 1,
+    "floor_name": "Floor 1 (Ground)",
+    "size": "M",
+    "occupied": false,
+    "ticket_id": null
+  },
+  {
+    "spot_id": "1-07",
+    "floor_id": 1,
+    "floor_name": "Floor 1 (Ground)",
+    "size": "M",
+    "occupied": false,
+    "ticket_id": null
+  },
+  {
+    "spot_id": "1-08",
+    "floor_id": 1,
+    "floor_name": "Floor 1 (Ground)",
+    "size": "L",
+    "occupied": false,
+    "ticket_id": null
+  },
+  {
+    "spot_id": "1-09",
+    "floor_id": 1,
+    "floor_name": "Floor 1 (Ground)",
+    "size": "L",
+    "occupied": false,
+    "ticket_id": null
+  },
+  {
+    "spot_id": "1-10",
+    "floor_id": 1,
+    "floor_name": "Floor 1 (Ground)",
+    "size": "M",
+    "occupied": false,
+    "ticket_id": null
+  },
+  {
+    "spot_id": "2-01",
+    "floor_id": 2,
+    "floor_name": "Floor 2",
+    "size": "M",
+    "occupied": false,
+    "ticket_id": null
+  },
+  {
+    "spot_id": "2-02",
+    "floor_id": 2,
+    "floor_name": "Floor 2",
+    "size": "M",
+    "occupied": false,
+    "ticket_id": null
+  },
+  {
+    "spot_id": "2-03",
+    "floor_id": 2,
+    "floor_name": "Floor 2",
+    "size": "S",
+    "occupied": false,
+    "ticket_id": null
+  },
+  {
+    "spot_id": "2-04",
+    "floor_id": 2,
+    "floor_name": "Floor 2",
+    "size": "S",
+    "occupied": false,
+    "ticket_id": null
+  },
+  {
+    "spot_id": "2-05",
+    "floor_id": 2,
+    "floor_name": "Floor 2",
+    "size": "L",
+    "occupied": false,
+    "ticket_id": null
+  },
+  {
+    "spot_id": "2-06",
+    "floor_id": 2,
+    "floor_name": "Floor 2",
+    "size": "L",
+    "occupied": false,
+    "ticket_id": null
+  },
+  {
+    "spot_id": "2-07",
+    "floor_id": 2,
+    "floor_name": "Floor 2",
+    "size": "M",
+    "occupied": false,
+    "ticket_id": null
+  },
+  {
+    "spot_id": "2-08",
+    "floor_id": 2,
+    "floor_name": "Floor 2",
+    "size": "M",
+    "occupied": false,
+    "ticket_id": null
+  },
+  {
+    "spot_id": "2-09",
+    "floor_id": 2,
+    "floor_name": "Floor 2",
+    "size": "M",
+    "occupied": false,
+    "ticket_id": null
+  },
+  {
+    "spot_id": "2-10",
+    "floor_id": 2,
+    "floor_name": "Floor 2",
+    "size": "S",
+    "occupied": false,
+    "ticket_id": null
+  },
+  {
+    "spot_id": "3-01",
+    "floor_id": 3,
+    "floor_name": "Floor 3",
+    "size": "M",
+    "occupied": false,
+    "ticket_id": null
+  },
+  {
+    "spot_id": "3-02",
+    "floor_id": 3,
+    "floor_name": "Floor 3",
+    "size": "L",
+    "occupied": false,
+    "ticket_id": null
+  },
+  {
+    "spot_id": "3-03",
+    "floor_id": 3,
+    "floor_name": "Floor 3",
+    "size": "M",
+    "occupied": false,
+    "ticket_id": null
+  },
+  {
+    "spot_id": "3-04",
+    "floor_id": 3,
+    "floor_name": "Floor 3",
+    "size": "M",
+    "occupied": false,
+    "ticket_id": null
+  },
+  {
+    "spot_id": "3-05",
+    "floor_id": 3,
+    "floor_name": "Floor 3",
+    "size": "S",
+    "occupied": false,
+    "ticket_id": null
+  },
+  {
+    "spot_id": "3-06",
+    "floor_id": 3,
+    "floor_name": "Floor 3",
+    "size": "M",
+    "occupied": false,
+    "ticket_id": null
+  },
+  {
+    "spot_id": "3-07",
+    "floor_id": 3,
+    "floor_name": "Floor 3",
+    "size": "L",
+    "occupied": false,
+    "ticket_id": null
+  },
+  {
+    "spot_id": "3-08",
+    "floor_id": 3,
+    "floor_name": "Floor 3",
+    "size": "M",
+    "occupied": false,
+    "ticket_id": null
+  }
+]
